@@ -359,31 +359,16 @@
     color: var(--primary-orange-dark); 
   }
   
-  /* Projects Section - Enhanced 3D Carousel */
+  /* Projects Section */
   .projects-dark { 
-    background: var(--background-dark); 
-    color: white; 
+    background: var(--background-white); 
+    color: var(--text-primary); 
     position: relative;
-    overflow: hidden;
   }
   
-  .projects-dark::before { 
-    content: ""; 
-    position: absolute; 
-    inset: 0; 
-    background: radial-gradient(circle at 18% 24%, rgba(255,190,120,0.18), transparent 60%);
-    opacity: 0.45; 
-    pointer-events: none; 
-  }
-  
+  .projects-dark::before,
   .projects-dark::after { 
-    content: ""; 
-    position: absolute; 
-    inset: 0; 
-    background: linear-gradient(140deg, rgba(205,133,63,0.22), rgba(255,255,255,0) 58%);
-    mix-blend-mode: overlay; 
-    opacity: 0.35; 
-    pointer-events: none; 
+    content: none; 
   }
   
   .projects-dark-inner { 
@@ -403,8 +388,8 @@
     letter-spacing: 2.4px; 
     font-weight: 600; 
     text-transform: uppercase; 
-    background: rgba(255,255,255,0.08); 
-    color: #ffdfc0; 
+    background: rgba(210,105,30,0.1); 
+    color: var(--primary-orange-dark); 
     padding: 0.55rem 0.9rem; 
     border-radius: 999px; 
     margin-bottom: 1.1rem;
@@ -415,15 +400,35 @@
     line-height: 1.12; 
     margin: 0 0 1rem; 
     font-weight: 700; 
-    color: #ffffff;
+    color: var(--text-primary);
   }
   
   .projects-lede { 
     font-size: clamp(0.95rem, 1.4vw, 1.05rem); 
     line-height: 1.55; 
-    color: #c2c8ce; 
+    color: var(--text-secondary); 
     margin: 0 auto; 
     max-width: 66ch;
+  }
+
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: clamp(1rem, 2.5vw, 2rem);
+  }
+
+  .project-card {
+    margin: 0;
+  }
+
+  .project-card img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 0.8rem;
+    box-shadow: var(--shadow-md);
+    display: block;
   }
   
   /* Enhanced 3D Projects Carousel */

@@ -1,20 +1,20 @@
 /* About Hero Section */
-.about-slim-hero { 
-    background: linear-gradient(135deg, var(--secondary-blue) 0%, var(--secondary-blue-light) 50%, #2d3748 100%);
-    color: white; 
+.about-slim-hero {
+    background: #ffffff;
+    color: #1e293b;
     position: relative;
     padding: 4rem 0;
     min-height: 70vh;
     display: flex;
     align-items: center;
   }
-  
-  .about-slim-hero::before { 
-    content: ""; 
-    position: absolute; 
-    inset: 0; 
-    background: linear-gradient(135deg, rgba(210,105,30,0.1), transparent 60%);
-    pointer-events: none; 
+
+  .about-slim-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(210,105,30,0.03), transparent 60%);
+    pointer-events: none;
   }
   
   .about-slim-grid { 
@@ -34,22 +34,22 @@
     }
   }
   
-  .about-slim-title { 
-    font-size: clamp(2.5rem, 5vw, 3.5rem); 
-    font-weight: 800; 
-    margin-bottom: 1.5rem; 
-    color: white;
-    background: linear-gradient(135deg, #ffffff 0%, #d2691e 100%);
+  .about-slim-title {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+    color: #1e293b;
+    background: linear-gradient(135deg, #1e293b 0%, #d2691e 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
     line-height: 1.1;
   }
-  
-  .about-slim-lede { 
-    font-size: clamp(1.1rem, 2vw, 1.3rem); 
-    color: rgba(255,255,255,0.9); 
-    margin-bottom: 2rem; 
+
+  .about-slim-lede {
+    font-size: clamp(1.1rem, 2vw, 1.3rem);
+    color: #4b5563;
+    margin-bottom: 2rem;
     max-width: 60ch;
     line-height: 1.6;
     font-weight: 400;
@@ -64,23 +64,22 @@
     gap: 1rem;
   }
   
-  .about-slim-points li { 
-    font-size: 0.9rem; 
-    letter-spacing: 1px; 
-    text-transform: uppercase; 
-    font-weight: 600; 
-    background: rgba(210,105,30,0.2); 
-    color: var(--primary-orange); 
-    padding: 0.75rem 1.25rem; 
-    border-radius: 12px; 
-    border: 1px solid rgba(210,105,30,0.3);
+  .about-slim-points li {
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 600;
+    background: rgba(210,105,30,0.08);
+    color: var(--primary-orange);
+    padding: 0.75rem 1.25rem;
+    border-radius: 12px;
+    border: 1px solid rgba(210,105,30,0.2);
     text-align: center;
     transition: all 0.3s ease;
-    backdrop-filter: blur(10px);
   }
-  
+
   .about-slim-points li:hover {
-    background: rgba(210,105,30,0.3);
+    background: rgba(210,105,30,0.15);
     transform: translateY(-2px);
     box-shadow: 0 8px 25px rgba(210,105,30,0.2);
   }

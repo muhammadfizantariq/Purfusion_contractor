@@ -36,27 +36,32 @@
   }
   
   .brand .logo { 
-    height: 32px; 
-    width: 96px; 
+    height: 48px; 
+    width: 144px; 
     object-fit: contain;
     display: block;
   }
   
   .brand-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.1rem;
     font-family: 'Inter', sans-serif;
+  }
+
+  .brand-main {
     font-size: 1.5rem;
     font-weight: 700;
     letter-spacing: 1px;
     color: white;
   }
-  
+
   .brand-suffix {
     font-weight: 500;
     font-size: 0.7rem;
     letter-spacing: 2px;
-    margin-left: 0.5rem;
     color: var(--primary-orange);
-    vertical-align: middle;
   }
   
   .nav { 
@@ -214,17 +219,21 @@
       padding: 0.5rem 1rem; 
     }
     
-    .brand { 
-      gap: 0.08rem; 
+    .brand {
+      gap: 0.08rem;
     }
-    
-    .brand-text { 
-      font-size: 1.25rem; 
+
+    .brand-main {
+      font-size: 1.25rem;
     }
-    
-    .brand .logo { 
-      height: 22px; 
-      width: 66px; 
+
+    .brand-suffix {
+      font-size: 0.6rem;
+    }
+
+    .brand .logo {
+      height: 36px;
+      width: 108px;
       object-fit: contain;
     }
   }
